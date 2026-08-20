@@ -1,0 +1,14 @@
+p {
+  font-family: Arial, sans-serif;
+  color: #3e02ae;
+}
+
+.highlight {
+  background-color: blue;
+  font-weight: bold;
+}
+
+#judul-utama {
+  color: purple;
+  text-align: center;
+}
